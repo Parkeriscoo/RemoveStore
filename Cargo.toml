@@ -1,0 +1,11 @@
+[package]
+name = "remove_store"
+version = "0.1.0"
+edition = "2021"
+description = "Removes the Store row from the GTA VI pause menu"
+
+[lib]
+crate-type = ["cdylib"]
+
+[profile.release]
+panic = "abort"
